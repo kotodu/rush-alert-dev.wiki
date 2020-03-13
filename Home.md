@@ -1,1 +1,3 @@
-Welcome to the rush-alert-dev wiki!
+# このページは
+- 調べたことを記録します
+- Gitに上げてないprivateにはもう少し自分よりに書く
